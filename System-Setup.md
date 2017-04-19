@@ -1,8 +1,3 @@
-# Welcome
-
-First of all, welcome to the software automation qa wiki.
-
-
 # Setup
 
 Ok, let's go directly to a business. 
@@ -21,10 +16,15 @@ My lessons are based on the following system specifications:
   -  [Wireshark](https://www.wireshark.org/download.html) (macOS 10.6 and later) && [Charles](https://www.charlesproxy.com/download/) 
 
 
+***
+
 After you have all these tools installed on your Mac, you will need to go to a terminal and navigate to your home directory. 
 
-You can do it by running this command: `cd ~/`
+You can do it by running this command: 
+`cd ~/`
 
-Next you need to check if you have .bash_profile file there. Run this command and see if file is there `ls -la`
+Next you need to check if you have .bash_profile file there. Run this command and see if file is there:
+`ls -la`
 
-If you don't have .bash_profile you need to run this command: `touch .bash_profile`
+If you don't have .bash_profile you need to run this command: 
+`touch .bash_profile`
