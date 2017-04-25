@@ -4,11 +4,11 @@
 
 **via Homebrew**
 
-This is the easiest way.
+1. Install (the easiest way)
 
 ` $ brew install mitmproxy `
 
-To launch mitmproxy:
+2. Run / launch mitmproxy
 
 ` $ mitmproxy              `
 
