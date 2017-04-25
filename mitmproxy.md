@@ -1,4 +1,4 @@
-# MITMProxy installation guide
+# mitmproxy installation & setup guide
 
 ## How to install and run mitmproxy
 
