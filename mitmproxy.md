@@ -13,7 +13,7 @@ This is the easiest way.
 
 By default mitmproxy will run on your localhost and port 8080
 
-## Configure your android device connection
+## How to configure your Android device
 
 **Your android device and your mac must be on the same network!**
 
@@ -41,6 +41,11 @@ Android:
 
 13. Click on **mitmproxy-ca-cert.cer**
 14. At this point it will ask for your pin and after you enter it, you should be good to go
+
+
+## How to configure your iOS device
+
+This [page](http://jasdev.me/intercepting-ios-traffic) explains in great detail how to configure mitmproxy with iOS.
 
 
 ## How to find IP address on mac
