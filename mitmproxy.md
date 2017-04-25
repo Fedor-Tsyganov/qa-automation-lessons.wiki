@@ -6,9 +6,9 @@
 
 This is the easiest way.
 
-` $ brew install mitmproxy                             `
-
-` $ mitmproxy               # it will launch mitmproxy `
+` $ brew install mitmproxy `
+To launch mitmproxy:
+` $ mitmproxy              `
 
 
 By default mitmproxy will run on your localhost and port 8080
