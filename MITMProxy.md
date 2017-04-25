@@ -6,10 +6,8 @@
 
 This is the easiest way.
 
-`
-$ brew install mitmproxy
-$ mitmproxy               # it will launch mitmproxy
-`
+` $ brew install mitmproxy                             `
+` $ mitmproxy               # it will launch mitmproxy `
 
 By default mitmproxy will run on your localhost and port 8080
 
@@ -31,22 +29,20 @@ Android:
 
 10. Open terminal
 11. Type following command: 
-`
-$ cd ~/.mitmproxy
-$ adb push mitmproxy-ca-cert.cer /sdcard/Download/mitmproxy-ca-cert.cer
-`
+
+` $ cd ~/.mitmproxy `
+` $ adb push mitmproxy-ca-cert.cer /sdcard/Download/mitmproxy-ca-cert.cer `
+
 12. Open any File navigator in android and go to > Internal storage > Download
 13. Click on **mitmproxy-ca-cert.cer**
 14. At this point it will ask for your pin and after you enter it, you should be good to go
 
 ## How to find IP address on mac
 
-(*) How to find your laptop's IP address easy way (macOS):
+An easy way to find your laptop's IP address on macOS:
 
 * Go to System Preferences
 * Click on Network
 * Look in Status table for IP address
 
-If you want to read more, go to this [link]
-
-[link](http://wiki.cacert.org/FAQ/ImportRootCert#Android_Phones_.26_Tablets)
+If you want to read more, go to this [link](http://wiki.cacert.org/FAQ/ImportRootCert#Android_Phones_.26_Tablets)
