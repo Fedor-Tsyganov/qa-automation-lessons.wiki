@@ -7,6 +7,7 @@
 This is the easiest way.
 
 ` $ brew install mitmproxy                             `
+
 ` $ mitmproxy               # it will launch mitmproxy `
 
 
@@ -31,6 +32,7 @@ Android:
 11. Type following commands: 
 
 ` $ cd ~/.mitmproxy `
+
 ` $ adb push mitmproxy-ca-cert.cer /sdcard/Download/mitmproxy-ca-cert.cer `
 
 12. Open any File navigator in android and go to 
