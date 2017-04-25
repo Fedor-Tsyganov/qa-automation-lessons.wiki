@@ -7,7 +7,9 @@
 This is the easiest way.
 
 ` $ brew install mitmproxy `
+
 To launch mitmproxy:
+
 ` $ mitmproxy              `
 
 
